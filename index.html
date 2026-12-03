@@ -148,6 +148,8 @@ h2 { font: 800 clamp(1.8rem, 4vw, 2.6rem)/1.05 var(--display); letter-spacing: -
 .facts { display: grid; gap: 14px; margin: 22px 0 0; padding: 0; list-style: none; }
 .facts li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 12px; border-top: 1px solid var(--rule); padding-top: 12px; }
 .facts .label { padding-top: 4px; }
+.facts a { color: var(--accent); text-underline-offset: 3px; }
+.facts a:hover { text-decoration-thickness: 2px; }
 .li-btn { display: inline-flex; margin-top: 24px; padding: 12px 18px; border-radius: 999px; background: var(--c-money); color: var(--on-color); text-decoration: none; font: 600 .95rem/1 var(--body); }
 .li-btn:hover { filter: brightness(1.08); }
 .portrait .cap b { font-size: clamp(1.8rem, 5vw, 2.4rem); }
@@ -332,8 +334,8 @@ footer b { color: var(--night-ink); font-family: var(--display); }
           <li><span class="label">School</span><span>Phillips Exeter Academy, class of 2028</span></li>
           <li><span class="label">Founder</span><span>Exeter Quantum Computing Club</span></li>
           <li><span class="label">Research</span><span>Quantum error correction and quantum sensing</span></li>
-          <li><span class="label">First paper</span><span>Predicting failures in a noisy error-correcting code with a neural network</span></li>
-          <li><span class="label">Current work</span><span>Adaptive Error-Corrected Quantum Sensing Under Nonstationary Noise: An Application to Human Biomagnetic Signals</span></li>
+          <li><span class="label">First paper</span><span><a href="https://www.researchsquare.com/article/rs-11555403/v1" target="_blank" rel="noopener">Convolutional Neural Network versus Persistence for Forecasting Syndrome-Rate Threshold Crossings</a> (Research Square preprint)</span></li>
+          <li><span class="label">Current work</span><span>Drift-Tolerant Quantum Computational Sensing for Early Detection of Power-Line Faults</span></li>
         </ul>
         <a class="li-btn" href="https://www.linkedin.com/in/ashton-reddy/" target="_blank" rel="noopener">Follow Ashton on LinkedIn</a>
       </div>
